@@ -94,6 +94,6 @@ disco_Gomez
 "3.Thriller" 
 "3.Back To Black" 
 
-"Disco 1" 
-"Disco 2" 
-"Disco 3" 
+1. Queen — A Night at the Opera
+2. Michael Jackson — Thriller
+3. Adele — 21
