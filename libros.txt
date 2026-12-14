@@ -90,6 +90,6 @@ Libro_Gomez
 
 
 ------------
-"Libro 1" 
-"Libro 2" 
-"Libro 3" 
+1. Don Quijote de la Mancha – Miguel de Cervantes
+2. La sombra del viento – Carlos Ruiz Zafón
+3. El principito – Antoine de Saint-Exupéry
